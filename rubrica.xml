@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Rubrica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="rubrica.xsd">
+  <Alunno>
+    <nome>Alessandro Sanchi</nome>
+    <voto_pratico>7</voto_pratico>
+    <voto_teorico>6</voto_teorico>
+    <media>6.5</media>
+    <insufficiente>no</insufficiente>
+    <commento>Verifica copiata con chat,2,.</commento>
+  </Alunno>
+  <Alunno>
+    <nome>Arlotti Marco</nome>
+    <voto_pratico>9</voto_pratico>
+    <voto_teorico>2</voto_teorico>
+    <media>5.5</media>
+    <insufficiente>si</insufficiente>
+    <commento>Bravo</commento>
+  </Alunno>
+  <Alunno>
+    <nome>Bruscolini Alberto</nome>
+    <voto_pratico>5</voto_pratico>
+    <voto_teorico>9</voto_teorico>
+    <media>7</media>
+    <insufficiente>no</insufficiente>
+    <commento>ha copiato, ma non lo scoperto</commento>
+  </Alunno>
+</Rubrica>

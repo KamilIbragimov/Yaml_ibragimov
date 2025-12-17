@@ -1,0 +1,24 @@
+rubrica:
+- Alunno:
+    nome: "Alessandro Sanchi"
+    voto_pratico: 7.0
+    voto_teorico: 6.0
+    media: 6.5
+    insufficiente: "no"
+    commento: "Verifica copiata con chat,2,."
+- Alunno:
+    nome: "Arlotti Marco"
+    voto_pratico: 9.0
+    voto_teorico: 2.0
+    media: 5.50
+    insufficiente: "si"
+    commento: "Bravo"
+- Alunno:
+    nome: "Bruscolini Alberto"
+    voto_pratico: 5.0
+    voto_teorico: 9.0
+    media: 7.0
+    insufficiente: "no"
+    commento: "ha copiato, ma non lo scoperto"
+
+
