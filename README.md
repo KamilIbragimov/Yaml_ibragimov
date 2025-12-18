@@ -1,11 +1,11 @@
 # **Esercizio Yaml Tpsit**
 
 ## *Creazione file YAML*
-- il nome dell'alunno/a, 
-- il voto pratico, 
-- quello teorico, 
-- se insufficiente calcolando la media e scrivendo sì/no
-- un commento sulla prova sostenuta.
+- Il nome dell'alunno/a. 
+- Il voto pratico.
+- Quello teorico. 
+- Se insufficiente calcolando la media e scrivendo sì/no.
+- Un commento sulla prova sostenuta.
 
 ```yaml
 rubrica:
@@ -29,24 +29,24 @@ rubrica:
     voto_teorico: 9.0
     media: 7.0
     insufficiente: "no"
-    commento: "ha copiato, ma non lo scoperto"
+    commento: "ha copiato, ma non l'ho scoperto"
 ```
 
 # **Spiegazione del file YAML**
 
 ### Il file YAML rappresenta una rubrica di alunni con i seguenti campi
-- nome: il nome dell'alunno/a
-- voto_pratico: il voto pratico ottenuto
-- voto_teorico: il voto teorico ottenuto
-- media: la media tra i due voti
-- insufficiente: indica se l'alunno è insufficiente (sì/no)
-- commento: un commento sulla prova sostenuta
+- nome: il nome dell'alunno/a.
+- voto_pratico: il voto pratico ottenuto.
+- voto_teorico: il voto teorico ottenuto.
+- media: la media tra i due voti.
+- insufficiente: indica se l'alunno è insufficiente (sì/no).
+- commento: un commento sulla prova sostenuta.
 
 Ogni alunno è rappresentato come un elemento della lista "rubrica", con i relativi dettagli organizzati in una struttura chiave-valore.
 
 ## **Creazione file XML**
 
-Abbiamo creato il file xml prendendo spunto dal file yaml.
+Ho creato il file xml prendendo spunto dal file yaml.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -80,7 +80,7 @@ Abbiamo creato il file xml prendendo spunto dal file yaml.
 
 ## **Creazione file XSD**
 
-Abbiamo creato lo schema xsd per validare il file xml.
+Ho creato lo schema xsd per validare il file xml.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -128,7 +128,7 @@ Contiene:
 
 La validazione consente di garantire **l'integrità dei dati** [^2] . 
 
-#### 2. **Generazione dei File Dati**
+#### 2. **File Dati**
 
 - *File YAML* (ibragimov.yaml): Contiene i dati in formato leggibile
 - *File XML* (rubrica.xml): Trasformazione dei dati YAML in formato XML 
@@ -150,7 +150,7 @@ Rispondi alle seguenti domande:
     - [ ] Sì
     - [ ] No
 
-3. **Non ci sono chiavi duplicate o riferimenti mancanti?**
+3.  **Non ci sono chiavi duplicate o riferimenti mancanti nello yaml?**
     - [ ] Sì
     - [ ] No
 
